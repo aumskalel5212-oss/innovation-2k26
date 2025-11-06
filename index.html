@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Innovation 2k26 — Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="body-bg" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="particles"></div>
+</div>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">I2K</div><div><div class="brand-title">Innovation 2k26</div><small class="muted">College Events</small></div></div>
+    <nav class="nav">
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="events.html">Events</a>
+      <a href="attendees.html">Attendees</a>
+    </nav>
+    <div style="margin-top:16px"><a href="login.html" id="navAuth" class="ghost" style="display:inline-block;padding:8px 10px;border-radius:8px;text-decoration:none">Sign in</a></div>
+  </aside>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div><h1>Welcome 👋</h1><div class="muted">Manage your campus events & registrations</div></div>
+      <div class="controls">
+        <input id="globalSearch" placeholder="Search events..." />
+        <a class="btn" href="events.html">Manage Events</a>
+      </div>
+    </header>
+
+    <section class="cards" id="stats">
+      <div class="card"><h3>Upcoming Events</h3><div class="big" id="eventsCount">0</div></div>
+      <div class="card"><h3>Registrations</h3><div class="big" id="regsCount">0</div></div>
+      <div class="card"><h3>Check-ins Today</h3><div class="big" id="checkinCount">0</div></div>
+      <div class="card"><h3>Tickets Sold</h3><div class="big" id="ticketsSold">0</div></div>
+    </section>
+
+    <section class="panel">
+      <h3>Upcoming Events</h3>
+      <div id="upcomingList" class="list"></div>
+    </section>
+  </main>
+</div>
+<script src="assets/js/app.js"></script>
+<script>
+renderDashboard();
+</script>
+
+<!-- Chatbot widget -->
+<div id="chatWidget" aria-hidden="false">
+  <button id="chatToggle" class="btn" title="Help & Support">💬 Help</button>
+  <div id="chatPanel" style="display:none" role="dialog" aria-label="Chat support">
+    <div class="chatHeader">
+      <div><strong>Innovation 2k26 Assistant</strong><div class="muted small">Ask about events, registration, check-in</div></div>
+      <button id="chatClose" class="ghost">✕</button>
+    </div>
+    <div id="chatBody" class="chatBody" aria-live="polite"></div>
+    <div class="chatInput">
+      <input id="chatInputField" placeholder="Type your question e.g. 'How to register?'" />
+      <button id="chatSend" class="btn">Send</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

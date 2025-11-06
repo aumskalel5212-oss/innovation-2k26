@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Innovation 2k26 — Users</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">I2K</div><div><div class="brand-title">Innovation 2k26</div><small class="muted">Users</small></div></div>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="events.html">Events</a>
+      <a href="attendees.html">Attendees</a>
+      <a href="users.html" class="active">Users</a>
+    </nav>
+    <div style="margin-top:16px"><a href="login.html" id="navAuth" class="ghost" style="display:inline-block;padding:8px 10px;border-radius:8px;text-decoration:none">Sign in</a></div>
+  </aside>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div>
+        <h1>User Management</h1>
+        <div class="muted small">Create and manage users (admin only)</div>
+      </div>
+      <div class="controls">
+        <button class="btn" id="newUserBtn">+ New User</button>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div id="usersTable"></div>
+    </section>
+  </main>
+</div>
+
+<!-- modal -->
+<div class="modal-backdrop" id="userModalBackdrop">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h3 id="userModalTitle">Create User</h3><button onclick="closeUserModal()">✕</button>
+    </div>
+    <div class="form-row">
+      <input id="userName" placeholder="Full name">
+      <select id="userRole"><option value="student">Student</option><option value="admin">Admin</option></select>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:8px">
+      <button onclick="closeUserModal()" class="btn muted-btn">Cancel</button>
+      <button onclick="saveUser()" class="btn">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+<script>
+initUsersPage();
+</script>
+</body>
+</html>

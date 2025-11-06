@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Inter-College Hackathon",
+    "date": "2025-11-20T10:00",
+    "venue": "Hall A",
+    "capacity": 200,
+    "regs": 130,
+    "desc": "24-hour coding competition."
+  },
+  {
+    "id": 2,
+    "title": "Guest Lecture: AI in Education",
+    "date": "2025-11-10T14:00",
+    "venue": "Auditorium",
+    "capacity": 300,
+    "regs": 210,
+    "desc": "Talk by industry expert."
+  },
+  {
+    "id": 3,
+    "title": "Cultural Night",
+    "date": "2025-12-05T18:30",
+    "venue": "Open Grounds",
+    "capacity": 1000,
+    "regs": 600,
+    "desc": "Music, dance and performances."
+  }
+]

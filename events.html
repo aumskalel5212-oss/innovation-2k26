@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Innovation 2k26 — Events</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="body-bg" aria-hidden="true">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="particles"></div>
+</div>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">I2K</div><div><div class="brand-title">Innovation 2k26</div><small class="muted">Events</small></div></div>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="events.html" class="active">Events</a>
+      <a href="attendees.html">Attendees</a>
+    </nav>
+    <div style="margin-top:16px"><a href="login.html" id="navAuth" class="ghost" style="display:inline-block;padding:8px 10px;border-radius:8px;text-decoration:none">Sign in</a></div>
+  </aside>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <h1>Events</h1>
+      <div class="controls">
+        <input id="search" placeholder="Search by title or venue">
+        <button class="btn" id="newEventBtn" class="admin-only">+ New Event</button>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div id="eventsTable"></div>
+    </section>
+  </main>
+</div>
+
+<!-- modal -->
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h3 id="modalTitle">Create Event</h3><button onclick="closeModal()">✕</button>
+    </div>
+    <div class="form-row">
+      <input id="evTitle" placeholder="Title">
+      <input id="evDate" type="datetime-local">
+    </div>
+    <div class="form-row">
+      <input id="evVenue" placeholder="Venue">
+      <input id="evCapacity" type="number" placeholder="Capacity">
+    </div>
+    <div><textarea id="evDesc" placeholder="Short description"></textarea></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:8px">
+      <button onclick="closeModal()" class="btn muted-btn">Cancel</button>
+      <button onclick="saveEvent()" class="btn">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/app.js"></script>
+<script>
+initEventsPage();
+</script>
+
+<!-- Chatbot widget -->
+<div id="chatWidget" aria-hidden="false">
+  <button id="chatToggle" class="btn" title="Help & Support">💬 Help</button>
+  <div id="chatPanel" style="display:none" role="dialog" aria-label="Chat support">
+    <div class="chatHeader">
+      <div><strong>Innovation 2k26 Assistant</strong><div class="muted small">Ask about events, registration, check-in</div></div>
+      <button id="chatClose" class="ghost">✕</button>
+    </div>
+    <div id="chatBody" class="chatBody" aria-live="polite"></div>
+    <div class="chatInput">
+      <input id="chatInputField" placeholder="Type your question e.g. 'How to register?'" />
+      <button id="chatSend" class="btn">Send</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
